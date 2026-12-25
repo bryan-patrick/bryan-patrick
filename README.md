@@ -4,8 +4,6 @@ I'm a pretty chill problem solver who spends most of my time solving problems th
 
 When I'm not staring mindlessly at a wall, I enjoy playing hockey, chess, any Soulsborne games, and pretty much anything else that can ruin a perfectly good afternoon.
 
-## My projects
-
 I'm currently building [Léo & Poe](https://github.com/bryan-patrick/leo-and-poe-public), a mobile language learning app. 🐱 🐦
 
 I also have a fun mobile baseball game in early development! ⚾
