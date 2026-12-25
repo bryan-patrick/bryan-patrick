@@ -6,9 +6,9 @@ When I'm not staring mindlessly at a wall, I enjoy playing hockey, chess, any So
 
 ## My projects
 
-I'm currently building [Léo & Poe](https://github.com/bryan-patrick/leo-and-poe-public), a mobile language learning app.
+I'm currently building [Léo & Poe](https://github.com/bryan-patrick/leo-and-poe-public), a mobile language learning app. 🐱 🐦
 
-I also have a fun mobile baseball game in early development.
+I also have a fun mobile baseball game in early development! ⚾
 
 <p align="center">
   <img src="imgs/in-space.jpg" width="30%" alt="Léo in a space helmet with Poe flying overhead in a jetpack">
