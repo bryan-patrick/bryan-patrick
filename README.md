@@ -6,7 +6,7 @@ When I'm not staring mindlessly at a wall, I enjoy playing hockey, chess, any So
 
 I'm currently building [Léo & Poe](https://github.com/bryan-patrick/leo-and-poe-public), a mobile language learning app. 🐱 🐦
 
-Recently, I've taken up art as a hobby. I'm not good, but I enjoy it and it's given me an appreciation for just how incredibly talented actual artists are.
+Recently, I've been working on a lot of art. I'm not good, but I enjoy it and it's given me an appreciation for just how incredibly talented actual artists are.
 
 <p align="center">
   <img src="imgs/in-space.jpg" width="30%" alt="Léo in a space helmet with Poe flying overhead in a jetpack">
