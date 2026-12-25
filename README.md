@@ -13,7 +13,6 @@ I also have a fun mobile baseball game in early development.
 <p align="center">
   <img src="imgs/leo-loves-you.jpg" width="30%" alt="Léo lounging on a branch">
   <img src="imgs/moon-rue.jpg" width="30%" alt="Moonlit street">
-  <img src="imgs/poe-likes-sushi-too.jpg" width="30%" alt="Poe eyeing sushi">
 </p>
 
 Recently, I've taken up art as a hobby. I'm not particularly good, but I enjoy it, and it's given me an appreciation for just how incredibly talented actual artists are.
