@@ -11,9 +11,9 @@ I'm currently building [Léo & Poe](https://github.com/bryan-patrick/leo-and-poe
 I also have a fun mobile baseball game in early development.
 
 <p align="center">
-  <a href="https://github.com/bryan-patrick/leo-and-poe-public"><img src="imgs/leo-loves-you.jpg" width="31%" align="middle" alt="Léo, a brown cat, lounging on a branch above the water"></a>
-  <img src="imgs/moon-rue.jpg" width="31%" align="middle" alt="A full moon above a streetlamp and a winding road">
-  <a href="https://github.com/bryan-patrick/leo-and-poe-public"><img src="imgs/poe-likes-sushi-too.jpg" width="31%" align="middle" alt="Poe, a dark bird, eyeing four sushi rolls and a pair of chopsticks"></a>
+  <img src="imgs/leo-loves-you.jpg" width="30%" alt="Léo lounging on a branch">
+  <img src="imgs/moon-rue.jpg" width="30%" alt="Moonlit street">
+  <img src="imgs/poe-likes-sushi-too.jpg" width="30%" alt="Poe eyeing sushi">
 </p>
 
 Recently, I've taken up art as a hobby. I'm not particularly good, but I enjoy it, and it's given me an appreciation for just how incredibly talented actual artists are.
