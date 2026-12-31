@@ -2,9 +2,9 @@
 
 I'm a pretty chill problem solver who spends most of my time solving problems that probably wouldn't exist if I wasn't involved in the first place.
 
-When I'm not staring mindlessly at a wall, I enjoy playing hockey, chess, any Soulsborne game, and anything else that can ruin a perfectly good afternoon. 
-
 I'm currently building [⭐ Léo and Poe ⭐](https://github.com/bryan-patrick/leo-and-poe-public), a mobile language learning app. 🐈 🐦‍⬛
+
+When I'm not staring mindlessly at a wall, I enjoy playing hockey, chess, any Soulsborne game, and anything else that can ruin a perfectly good afternoon. 
 
 Also, I've been making art lately. Whether it actually qualifies as art is debatable. I have a lot of appreciation for real artists.
 
