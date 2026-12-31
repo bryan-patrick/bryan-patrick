@@ -6,7 +6,7 @@ I'm currently building [⭐ Léo and Poe ⭐](https://github.com/bryan-patrick/l
 
 When I'm not staring mindlessly at a wall, I enjoy playing hockey, chess, any Soulsborne game, and anything else that can ruin a perfectly good afternoon. 
 
-Also, I've been making art lately. Whether it actually qualifies as art is debatable. I have a lot of appreciation for real artists.
+Also, I've been making art lately!
 
 <p align="center">
   <img src="imgs/in-space.jpg" width="30%" alt="Léo in a space helmet with Poe flying overhead in a jetpack">
