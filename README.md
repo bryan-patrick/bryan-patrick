@@ -8,10 +8,8 @@ When I'm not staring mindlessly at a wall, I enjoy playing hockey, chess, any So
 
 Also, I've been making art lately! If you like art you should check out my favorite artist [Keita Morimoto](https://www.keitamorimoto.com/).
 
-<p align="center">
-  <img src="imgs/in-space.jpg" width="30%" alt="Léo in a space helmet with Poe flying overhead in a jetpack">
+<p align="left">
+  <img src="imgs/moon-rue.jpg" width="35%" alt="Moonlit street">
   &nbsp;&nbsp;
-  <img src="imgs/moon-rue.jpg" width="30%" alt="Moonlit street">
-  &nbsp;&nbsp;
-  <img src="imgs/léo-and-sushi.jpg" width="30%" alt="Poe fires a cannon on the beach while Léo watches from under an umbrella">
+  <img src="imgs/léo-and-sushi.jpg" width="35%" alt="Léo eyeing a plate of sushi">
 </p>
